@@ -4,6 +4,18 @@ An interactive reporting demo for a food-rescue marketplace. It brings order per
 
 **[Download the Power BI demo](report/FreshLoop-PowerBI-Demo.pbix)** and open it in Power BI Desktop for Windows. The PBIX contains imported sample data and can be explored offline.
 
+## Dashboard previews
+
+### Orders Overview
+
+![Orders Overview showing synthetic order volumes, completed orders, and completion rate over time](docs/orders-overview.png)
+
+### Mobile Activity
+
+![Mobile Activity showing synthetic tracked installs, latest daily active IDs, and daily activity trends](docs/mobile-activity.png)
+
+### Deals Overview
+
 ![Deals Overview showing synthetic deal counts, a business slicer, and a deal detail table](docs/dashboard.png)
 
 ## What you can explore
