@@ -45,4 +45,3 @@ These figures describe the internal project. The downloadable report uses fictio
 ## Run the SQL examples
 
 With the DuckDB CLI installed, start `duckdb` from the repository root and run `.read sql/reporting.sql`. The script reads the three sample CSVs and returns aggregates for the same reporting questions as the demo. Dates in the CSVs are local calendar dates in Sydney.
-

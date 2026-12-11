@@ -1,0 +1,37 @@
+deal_id,deal_name,source_business,deal_date,deal_status,stock_units
+D001,Bakery Rescue Bag,Harbour Pantry,2026-09-07,active,0
+D002,Seasonal Produce Box,Cedar Market,2026-09-08,inactive,0
+D003,Lunch Pack,Harbour Pantry,2026-09-09,inactive,0
+D004,Surprise Dinner Box,Harbour Pantry,2026-09-10,inactive,0
+D005,Breakfast Bundle,Gumleaf Grocer,2026-09-11,inactive,0
+D006,Deli Box,Harbour Pantry,2026-09-12,active,0
+D007,Bakery Rescue Bag,Gumleaf Grocer,2026-09-14,inactive,0
+D008,Seasonal Produce Box,Harbour Pantry,2026-09-15,inactive,0
+D009,Lunch Pack,Cedar Market,2026-09-16,active,0
+D010,Surprise Dinner Box,Gumleaf Grocer,2026-09-17,active,5
+D011,Breakfast Bundle,Coastal Oven,2026-09-18,active,4
+D012,Deli Box,Coastal Oven,2026-09-19,inactive,0
+D013,Bakery Rescue Bag,Juniper Kitchen,2026-09-21,active,0
+D014,Seasonal Produce Box,Cedar Market,2026-09-22,active,4
+D015,Lunch Pack,Gumleaf Grocer,2026-09-23,inactive,0
+D016,Surprise Dinner Box,Coastal Oven,2026-09-24,inactive,0
+D017,Breakfast Bundle,Cedar Market,2026-09-25,inactive,0
+D018,Deli Box,Cedar Market,2026-09-26,active,8
+D019,Bakery Rescue Bag,Juniper Kitchen,2026-09-28,active,3
+D020,Seasonal Produce Box,Juniper Kitchen,2026-09-29,inactive,0
+D021,Lunch Pack,Harbour Pantry,2026-09-30,inactive,0
+D022,Surprise Dinner Box,Juniper Kitchen,2026-10-01,inactive,0
+D023,Breakfast Bundle,Cedar Market,2026-10-02,inactive,0
+D024,Deli Box,Cedar Market,2026-10-03,inactive,0
+D025,Bakery Rescue Bag,Harbour Pantry,2026-10-05,inactive,0
+D026,Seasonal Produce Box,Coastal Oven,2026-10-06,active,0
+D027,Lunch Pack,Harbour Pantry,2026-10-07,active,2
+D028,Surprise Dinner Box,Cedar Market,2026-10-08,inactive,0
+D029,Breakfast Bundle,Harbour Pantry,2026-10-09,inactive,0
+D030,Deli Box,Coastal Oven,2026-10-10,inactive,0
+D031,Bakery Rescue Bag,Coastal Oven,2026-10-12,active,1
+D032,Seasonal Produce Box,Coastal Oven,2026-10-13,active,8
+D033,Lunch Pack,Gumleaf Grocer,2026-10-14,inactive,0
+D034,Surprise Dinner Box,Gumleaf Grocer,2026-10-15,inactive,0
+D035,Breakfast Bundle,Gumleaf Grocer,2026-10-16,active,8
+D036,Deli Box,Coastal Oven,2026-10-18,inactive,0
